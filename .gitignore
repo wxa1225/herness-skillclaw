@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Runtime data
+records/
+evolve_history.jsonl
+data/
+output/
+docs/
+
+# Local/private artifacts
+.claude/
+*.log
+*.pdf
+*.jpg
+*.jpeg
+*.png
+=50
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+*.env.local
+
+# uv
+uv.lock
